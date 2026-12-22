@@ -1,0 +1,213 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Uniqueness in Dietz, Flowers and Lockard's odd-power question for self-conjugate partitions beyond the Ma--Zhang threshold},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Self-conjugate partitions; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Uniqueness in Dietz, Flowers and Lockard's\\odd-power question for self-conjugate partitions\\beyond the Ma--Zhang threshold}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We extend Ma and Zhang's affirmative answer (2026, Corollary~5)
+to Dietz, Flowers and Lockard's Question~5.12 (2026, \S5, p.~404)
+by counting carries in a sum of powers.
+For every even integer $m\ge2$, the least odd exponent $r$ for which
+$m^r$ admits a self-conjugate $m$-ary partition is $m+1$.
+There is exactly one such partition at every odd exponent from
+$m+1$ through $3m-3$. We give an exact count at $3m-1$, the first
+odd exponent with more than one.
+\end{abstract}
+
+\section{From existence to uniqueness}
+An $m$-ary partition has parts in $\{1,m,m^2,\ldots\}$.
+Its Ferrers diagram has these row lengths in weakly decreasing order.
+Conjugation interchanges rows and columns. A conjugate $m$-ary
+partition (CMP) has $m$-ary rows and columns
+\cite[Definitions~1.1--1.2, p.~386]{DFL}. A self-conjugate partition
+equals its conjugate, so it suffices to check its rows.
+Dietz, Flowers and Lockard pose Question~5.12 \cite[p.~404]{DFL}:
+\begin{quote}
+\textquotedblleft When $m$ is even, is $m^{m+1}$ the smallest odd power of $m$ that
+posseses a self-conjugate CMP?\textquotedblright
+\end{quote}
+The answer is yes \cite[Corollaries~3 and 5, pp.~2--3]{MZ}.
+Flowers and Lockard constructed the partition at $m+1$ and showed how
+to increase the exponent by two by replacing each cell by an
+$m\times m$ square \cite[Lemma~4.2 and Theorem~5.4, pp.~467, 469]{FL}.
+This gives one example at every subsequent odd exponent
+\cite[Discussion~5.11, p.~404]{DFL}. How far does this construction
+give all the examples?
+
+\begin{theorem}\label{main}
+Let $m=2h$ for an integer $h\ge1$. For positive odd integers $r$,
+let $S_m(r)$ count the self-conjugate partitions of $m^r$ whose parts
+are nonnegative integral powers of $m$. Then
+\begin{align*}
+ S_m(r)&=0 &&(r<m+1),\\
+ S_m(r)&=1 &&(m+1\le r<3m-1),\\
+ S_m(3m-1)&=1+\binom{m-2}{h-1}\binom{m-1}{h-1}
+                 +\binom{m+h-2}{h-2},
+\end{align*}
+where a binomial coefficient with negative lower index is zero.
+\end{theorem}
+For example, the binary partition $(4,2,1,1)$ is unique at exponent $3$.
+At exponent $5$ its inflation $(8,8,4,4,2,2,2,2)$ is joined by a second
+diagram. For $m=4$ the counts at exponents $5,7,9,11$ are $1,1,1,8$.
+
+\section{The boundary and its carries}
+We use the powers of $m$ as coordinates for the boundary.
+This is a geometric form of the two-letter description in
+\cite[Theorem~2.7 and Corollary~2.9, pp.~389--390]{DFL}.
+A self-conjugate diagram as in Theorem~\ref{main} has width and height
+$m^a$ for some integer $a\ge0$. Since $r$ is odd, it cannot fill its bounding
+square. It also has more than one row, so $a<r<2a$.
+
+We use Flowers and Lockard's column decomposition
+\cite[equation~(2) and Theorem~2.2, pp.~461--462]{FL}.
+The first column has height $m^a$. For $0\le i<a$, columns
+$m^i+1,\ldots,m^{i+1}$ have one height $m^{c_i}$ because no row
+ends inside the block. In exponent coordinates draw a path from
+$(0,a)$ to $(a,0)$, going right from $(i,c_i)$ to $(i+1,c_i)$
+and filling the gaps with downward steps. Conversely every such path
+gives a CMP. Its right steps specify the weakly decreasing block
+heights, and every row ends at a power of $m$. Transposition reflects
+this boundary across the diagonal and reverses its direction, including
+any initial or final steps along the axes.
+
+At $(x,y)$ write $z=x+y-a$. Right steps raise $z$ by one and down
+steps lower it by one. Thus the sequence of levels starts and ends at
+zero and determines the path, since it determines all step directions.
+Transposition reverses the level sequence. In particular self-conjugacy
+is equivalent to this sequence being a palindrome.
+
+Count the first column and then the blocks. With $b=r-a\ge1$ we get
+\begin{equation}\label{sum}
+ m^r=m^a+(m-1)\sum_{i=0}^{a-1}m^{i+c_i},
+ \qquad
+ \sum_{i=0}^{a-1}m^{i+c_i}=\sum_{j=0}^{b-1}m^{a+j}.
+\end{equation}
+Each term on the left of the second identity represents an up-step
+from level $i+c_i-a$. Carrying $m$ equal terms into one term of the
+next exponent gives the unique base-$m$ expansion on the right.
+Every carry removes $m-1$ terms, so the number of carries is
+\begin{equation}\label{count}
+ k=\frac{a-b}{m-1}=\frac{2a-r}{m-1},\qquad r=2b+k(m-1).
+\end{equation}
+This recovers the divisibility in \cite[Corollary~2, p.~2]{MZ}.
+Here $k$ is positive and odd. Thus $r\ge m+1$, and $k=1$ whenever
+$r<3m-1$. At $r=3m-1$ the possibilities are $k=1$ and $k=3$.
+
+\subsection*{One carry}
+For fixed $r\ge m+1$ and $k=1$, equation~\eqref{count} fixes $b$ and $a$.
+Before undoing the carry, the right side of \eqref{sum} lists one
+up-step from each level $0,\ldots,b-1$. Undoing it replaces the step
+from some level $j$ by $m$ steps from $j-1$. If $j<b-1$ this leaves
+a step above a missing upward crossing of level $j$, impossible for
+a walk starting at zero.
+
+Hence $j=b-1$. For $b=1$ the walk consists of $m$ repetitions of
+a down-step followed by an up-step. For $b\ge2$ the walk climbs
+to $b-2$, makes $m+1$ trips to $b-1$ and back, then descends to zero.
+Indeed every edge below these trips in the visited range is crossed
+just once each way, so returning prematurely would prevent any later
+trip. Both descriptions give palindromes with $a$ up-steps and area
+$m^r$ by \eqref{sum}. This proves uniqueness for one carry, including
+its contribution at $3m-1$.
+
+\subsection*{Three carries}
+Now $r=3m-1$, $b=1$ and $a=3m-2$. Undo three carries starting
+with $m^a$. The first split creates $m$ terms at level $-1$,
+and the second splits one of them into $m$ terms at level $-2$.
+The third splits a term at level $-2$ or $-1$. Thus the numbers
+$(n_1,n_2,n_3)$ of up-steps from levels $-1,-2,-3$ are respectively
+\[
+ (m-1,m-1,m)\qquad\text{or}\qquad(m-2,2m,0).
+\]
+No up-step starts at a nonnegative level, so the walk stays at or
+below zero. Each edge is crossed equally often in both directions.
+
+Call a descent from $1-i$ to $-i$ and the segment up to the first
+return to $1-i$ an excursion of depth $i$. List the $n_i$ excursions
+of depth $i$ in order. Each contains a sequence of excursions of
+depth $i+1$ between its first and last steps. Thus a walk is specified
+by two lists of nonnegative integers, of lengths $n_1,n_2$ and sums
+$n_2,n_3$, respectively. Indeed one can group the $n_3$ innermost
+trips consecutively according to the second list, surround each group
+by a descent and ascent, and repeat with the first list. Reversal
+reverses both lists. Thus the diagram is self-conjugate exactly when
+both lists are palindromes.
+
+In the first case both lengths are $2h-1$. A palindromic list of
+this length and sum $t$ is specified by its first $h-1$ entries,
+whose sum is at most $\lfloor t/2\rfloor$. The middle entry absorbs
+the remainder after doubling that sum. By stars and bars, including
+a slack variable, the count is
+$\binom{\lfloor t/2\rfloor+h-1}{h-1}$. Taking $t=m-1$ and $t=m$
+independently gives the product in Theorem~\ref{main}.
+
+In the second case $m=2$ is impossible, since the walk cannot reach
+level $-2$ without returning through $-1$. For $m\ge4$ the second
+list is all zeros. The first has length $2h-2$ and sum $2m$,
+so its first half is an arbitrary list of $h-1$ nonnegative integers
+summing to $m$. There are $\binom{m+h-2}{h-2}$ choices.
+Each reconstructed walk has $3m-2$ up-steps and the prescribed
+sum~\eqref{sum}. The two cases are disjoint and the one-carry walk
+has a different width. This proves Theorem~\ref{main}.
+
+\begin{corollary}
+For an even integer $m\ge2$ and a positive odd integer $r$,
+there are at least two self-conjugate partitions of $m^r$ into
+powers of $m$ (including $1$) exactly when $r\ge3m-1$.
+\end{corollary}
+\begin{proof}
+The product in Theorem~\ref{main} is positive. Inflation by
+$m\times m$ squares \cite[Theorem~5.4]{FL} preserves distinctness,
+since contracting the blocks recovers each diagram.
+\end{proof}
+
+\paragraph{Verification.}
+Both Lean links use the namespace
+\texttt{D5.S3.Combinatorics.Partitions}.\par\noindent
+\href{https://github.com/the-omega-institute/trureturing/blob/b05ceb497bd134559c3c0f84d925c1643f7c65cb/D5/S3/Combinatorics/Partitions/OddPowerSelfConjugateCMP.lean}{\texttt{OddPowerSelfConjugateCMP.IsCMP}}
+requires power lengths for positive rows and columns.\par\noindent
+\href{https://github.com/the-omega-institute/trureturing/blob/b05ceb497bd134559c3c0f84d925c1643f7c65cb/D5/S3/Combinatorics/Partitions/EvenBaseOddPowerSelfConjugateCMP.lean}{\texttt{EvenBaseOddPowerSelfConjugateCMP.result}}
+proves that $m+1$ is the least odd exponent admitting a self-conjugate
+CMP for even $m\ge2$, including attainment. The counts and the corollary
+have written proofs above. The accompanying \texttt{verify.py} enumerates
+sets of row lengths for $m=2,4,6,8$ and all odd $r$ through $3m-1$.
+
+\begin{thebibliography}{9}
+\bibitem{DFL} G.~D. Dietz, T.~B. Flowers and S.~R. Lockard,
+\emph{A study of $m$-ary partitions whose conjugates are $q$-ary},
+J. Algebra Comb. Discrete Struct. Appl. \textbf{13}(3) (2026), 385--407.
+\href{https://doi.org/10.13069/jacodesmath.v13i3.393}{doi:10.13069/jacodesmath.v13i3.393}.
+\bibitem{FL} T.~B. Flowers and S.~R. Lockard,
+\emph{Conjugate $m$-ary partitions}, Australas. J. Combin.
+\textbf{81}(3) (2021), 458--473.
+\url{https://ajc.maths.uq.edu.au/pdf/81/ajc_v81_p458.pdf}.
+\bibitem{MZ} H.~Ma and W.~Zhang,
+\emph{Sharp thresholds for Dietz, Flowers and Lockard's self-conjugate
+partition questions: extending Flowers and Lockard's construction},
+Zenodo, 24 November 2026.
+\href{https://doi.org/10.5281/zenodo.24488525}{doi:10.5281/zenodo.24488525}.
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}

@@ -1,0 +1,23 @@
+{
+  "id": "dfl512-even-odd-power",
+  "revision": 1,
+  "problem_ids": [
+    "dfl512-even-odd-power"
+  ],
+  "topic": "Uniqueness and the first multiple count for self-conjugate m-ary partitions of odd powers",
+  "title": "Uniqueness in Dietz, Flowers and Lockard's odd-power question for self-conjugate partitions beyond the Ma-Zhang threshold",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We extend Ma and Zhang's affirmative answer (2026, Corollary 5) to Dietz, Flowers and Lockard's Question 5.12 (2026, §5, p. 404) by counting carries in a sum of powers. For every even integer m ≥ 2, the least odd exponent r for which m^r admits a self-conjugate m-ary partition is m+1. There is exactly one such partition at every odd exponent from m+1 through 3m−3. We give an exact count at 3m−1, the first odd exponent with more than one.",
+  "summary": "The least exponent was established by Ma and Zhang (https://doi.org/10.5281/zenodo.24488525) and is formalized by EvenBaseOddPowerSelfConjugateCMP.result. A boundary path proof shows that one carry forces uniqueness and counts the additional diagrams from three carries. Enumeration confirms the counts for even bases through 8 and odd exponents through 3m−1.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/b05ceb497bd134559c3c0f84d925c1643f7c65cb/D5/S3/Combinatorics/Partitions/EvenBaseOddPowerSelfConjugateCMP.lean"
+}

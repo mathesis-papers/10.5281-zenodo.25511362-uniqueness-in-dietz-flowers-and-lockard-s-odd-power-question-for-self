@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25511362-uniqueness-in-dietz-flowers-and-lockard-s-odd-power-question-for-self/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25511362-uniqueness-in-dietz-flowers-and-lockard-s-odd-power-question-for-self/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25511362-uniqueness-in-dietz-flowers-and-lockard-s-odd-power-question-for-self",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25511362-uniqueness-in-dietz-flowers-and-lockard-s-odd-power-question-for-self/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "dfl512-even-odd-power"
+}
