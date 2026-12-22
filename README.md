@@ -5,13 +5,15 @@
 We extend Ma and Zhang's affirmative answer (2026, Corollary 5) to Dietz, Flowers and Lockard's Question 5.12 (2026, §5, p. 404) by counting carries in a sum of powers. For every even integer m ≥ 2, the least odd exponent r for which m^r admits a self-conjugate m-ary partition is m+1. There is exactly one such partition at every odd exponent from m+1 through 3m−3. We give an exact count at 3m−1, the first odd exponent with more than one.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25511363](https://doi.org/10.5281/zenodo.25511363)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25511362](https://doi.org/10.5281/zenodo.25511362)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [dfl512-even-odd-power](https://mathesis-omega-research.apps.chrono-ai.fun/papers/dfl512-even-odd-power?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Uniqueness in Dietz, Flowers and Lockard's odd-power question for self-conjugate partitions beyond the Ma-Zhang threshold. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/dfl512-even-odd-power?version=1
+Haobo Ma, Wenlin Zhang (2026). Uniqueness in Dietz, Flowers and Lockard's odd-power question for self-conjugate partitions beyond the Ma-Zhang threshold. Mathesis, version 1. https://doi.org/10.5281/zenodo.25511363
 
 ## Statement progress
 
